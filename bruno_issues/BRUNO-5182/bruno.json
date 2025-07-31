@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "BRUNO-5182",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
