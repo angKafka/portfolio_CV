@@ -1,0 +1,67 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Ensures even spacing */
+    padding: 5px 14px;
+    height: 60px;
+    background-color: #202020; /* Add background */
+    color: white;
+}
+
+.logo-icon i {
+    color: red;
+    font-size: 28px;
+}
+
+.header-left,
+.header-mid,
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.header-mid {
+    flex: 2; /* Keep this moderate for balance */
+    justify-content: center;
+}
+
+.header-right {
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 500px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: white;
+    color: black;
+    font-size: 16px;
+}
+
+.header-left .logo {
+    display: flex;
+    gap: 10px;
+}
+
+.logo .logo-icon {
+    font-size: 24px;
+}
+
+.logo .logo-text {
+    font-weight: bold;
+    color: red;
+    font-size: 24px;
+}
+
+.notification-icon i {
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+}
